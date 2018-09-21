@@ -6,6 +6,12 @@ Se consolidaron las los ASR's de la siguiente manera:
 ![](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Priorizaci%C3%B3n%20de%20ASR's/Consolidado%20ASR%203.PNG?raw=true)
 ![](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Priorizaci%C3%B3n%20de%20ASR's/Consolidado%20ASR%204.PNG?raw=true)
 
+
+Paso seguido se realizo la identificación de riesgos:
 ![priorización de asr](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Priorizaci%C3%B3n%20de%20ASR's/Identificacion%20Riesgos.PNG?raw=true)
+
+Priorización de Riesgos Definitiva:
+![](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Priorizaci%C3%B3n%20de%20ASR's/Priorizacion%20Riesgos%20AMB.PNG?raw=true)
+
 
 [Matriz ASR](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Priorizaci%C3%B3n%20de%20ASR's/Priorizacion%20de%20ASR's.xlsx)
