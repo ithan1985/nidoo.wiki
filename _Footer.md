@@ -1,1 +1,1 @@
-1. Solo se utilizan botones de pago como PSE y PayU.
+Realizado por el grupo 1
