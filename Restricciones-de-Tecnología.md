@@ -6,7 +6,7 @@ Se identificaron las siguientes restricciones:
 - La herramienta de mercadeo por correo electrónico y mensajería SMS debe ser Activecampaign
 - El sistema de control de versiones y repositorio de código fuente debe ser Github
 - La administración de proyectos se debe llevar en Trello
-- Se debe utilizar como plataforma de computación en la nube AWS
+- Se debe utilizar como plataforma de computación en la nube, los servicios de Amazon Web Services (AWS)
 
 
 
