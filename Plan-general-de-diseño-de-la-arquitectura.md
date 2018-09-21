@@ -1,0 +1,1 @@
+Plan general de diseño de la arquitectura 
