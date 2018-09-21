@@ -1,1 +1,1 @@
-Nidoo Grupo 1
+1. Solo se utilizan botones de pago como PSE y PayU.
