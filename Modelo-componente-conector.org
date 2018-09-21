@@ -6,6 +6,8 @@
 </head>
 
 <body>
+<div class="ritz grid-container" dir="ltr">
     <iframe src="https://drive.google.com/drive/folders/1EM_quwy8SXb13eljK9Z28uObiWnfUK-i"></iframe>
+</div>
 </body>
 
