@@ -1,15 +1,1 @@
-<html>
-
-<head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <link type="text/css" rel="stylesheet" href="resourc==es/sheet.css">
-</head>
-
-<body>
-<div class="ritz grid-container" dir="ltr">
-    <iframe src="https://drive.google.com/drive/folders/1EM_quwy8SXb13eljK9Z28uObiWnfUK-i"></iframe>
-</div>
-</body>
-
-
-[[https://lh6.googleusercontent.com/wna4bo8jiqADCbeUWqbfKCR7WCrJDgfNdBDLnQ4RuTuV5ure8QAepzNgZhtF_bjJ5Co5xel0NiSZMQ=w1618-h948-rw]]
+s
