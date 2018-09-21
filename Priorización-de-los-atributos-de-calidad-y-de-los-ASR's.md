@@ -5,6 +5,5 @@ Se consolidaron las los ASR's de la siguiente manera:
 ![](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Priorizaci%C3%B3n%20de%20ASR's/Consolidado%20ASR%202.PNG?raw=true)
 
 ![priorización de asr](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Priorizaci%C3%B3n%20de%20ASR's/Identificacion%20Riesgos.PNG?raw=true)
-(https://github.com/ithan1985/nidoo/Documentación/Priorización de ASR's/Consolidado ASR.png?raw=true)
 
 [Matriz ASR](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Priorizaci%C3%B3n%20de%20ASR's/Priorizacion%20de%20ASR's.xlsx)
