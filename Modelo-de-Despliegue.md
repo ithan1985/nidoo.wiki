@@ -1,1 +1,1 @@
-modelo de despliegue
+![](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Modelo%20de%20despliegue/Modelo%20de%20despliegue.jpg)
