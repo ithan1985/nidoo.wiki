@@ -1,1 +1,1 @@
-Restricciones de negocio
+Se identificaron las siguientes restricciones:
