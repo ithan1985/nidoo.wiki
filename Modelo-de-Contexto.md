@@ -1,1 +1,1 @@
-![Modelo de Contexto](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Modelo%20Contexto/Contexto.png)modelo de contexto
+![Modelo de Contexto](https://github.com/ithan1985/nidoo/blob/master/Documentaci%C3%B3n/Modelo%20Contexto/Modelo%20de%20contexto.jpg)modelo de contexto
